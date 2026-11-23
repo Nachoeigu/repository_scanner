@@ -242,6 +242,6 @@ ENTRYPOINT_PREFIXES = ['main.', 'index.', 'app.']
 # ---------------------------------------------------------------------------
 INSTRUCTIONS = (
     'Esto es solo un overview del repositorio. Elegí los archivos que '
-    'necesites y respondé ÚNICAMENTE con una lista de paths relativos, uno '
-    'por línea, dentro de un bloque ```paths, sin comentarios.'
+    'necesites y respondé ÚNICAMENTE con un comando ```python3 extract.py "file1" "file2" "file3" ... "fileN"``` en donde los files siguen sus paths relativos, uno '
+    '- sin comentarios.'
 )
