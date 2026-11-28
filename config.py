@@ -183,7 +183,7 @@ TOKEN_WARN_THRESHOLD = 150_000
 MAX_ENTRIES_PER_DIR = 15
 
 # Recorte del README en el overview (chars). Flag --readme-max-chars.
-README_MAX_CHARS = 2000
+README_MAX_CHARS = 2000000
 
 # Nombre del directorio de salida (nunca se autoescanea; comparar resuelto).
 OUTPUT_DIRNAME = 'output'
